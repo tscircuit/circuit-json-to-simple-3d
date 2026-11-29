@@ -7,23 +7,15 @@ export function getColorFromBackgroundOptions(
 ): string {
   if (!background) return "white"
 
-  if (background.color) {
-    if (background.opacity !== undefined) {
-      try {
-        const color = Color(background.color)
-        const opacity = Math.max(0, Math.min(1, background.opacity))
-        return color.alpha(opacity).string()
-      } catch {
-        return "white"
-      }
-    }
-
-    if (isValidColor(background.color)) {
-      return background.color
-    }
-
+  const candidateColor = background.color || "white"
+  if (!isValidColor(candidateColor)) {
     return "white"
   }
 
-  return "white"
+  if (background.opacity !== undefined && Number.isFinite(background.opacity)) {
+    const clampedOpacity = Math.max(0, Math.min(1, background.opacity))
+    return Color(candidateColor).alpha(clampedOpacity).string()
+  }
+
+  return candidateColor
 }
