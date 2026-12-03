@@ -23,13 +23,26 @@ export function getDefaultCameraForComponents(
   let maxZ = Number.NEGATIVE_INFINITY
 
   for (const comp of components) {
-    const halfWidth = comp.width / 2
-    const halfHeight = comp.height / 2
+    if (!Number.isFinite(comp.center?.x) || !Number.isFinite(comp.center?.y)) {
+      continue
+    }
+    const halfWidth = Number.isFinite(comp.width) ? Math.abs(comp.width) / 2 : 0
+    const halfHeight = Number.isFinite(comp.height)
+      ? Math.abs(comp.height) / 2
+      : 0
 
     minX = Math.min(minX, comp.center.x - halfWidth)
     maxX = Math.max(maxX, comp.center.x + halfWidth)
     minZ = Math.min(minZ, comp.center.y - halfHeight)
     maxZ = Math.max(maxZ, comp.center.y + halfHeight)
+  }
+
+  if (!Number.isFinite(minX)) {
+    return {
+      position: { x: 10, y: 10, z: 10 },
+      lookAt: { x: 0, y: 0, z: 0 },
+      focalLength: 2,
+    }
   }
 
   // Calculate center and size of components
@@ -42,11 +55,13 @@ export function getDefaultCameraForComponents(
   let baseDist = componentSize * 1.5
   let effectiveZoomLevel: number | undefined
 
-  if (defaultZoomMultiplier !== undefined) {
-    if (defaultZoomMultiplier > 0) {
-      effectiveZoomLevel = defaultZoomMultiplier
-      baseDist = baseDist / effectiveZoomLevel
-    }
+  if (
+    defaultZoomMultiplier !== undefined &&
+    Number.isFinite(defaultZoomMultiplier) &&
+    defaultZoomMultiplier > 0
+  ) {
+    effectiveZoomLevel = defaultZoomMultiplier
+    baseDist = baseDist / effectiveZoomLevel
   }
 
   const dist = baseDist
