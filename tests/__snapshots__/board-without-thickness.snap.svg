@@ -1,0 +1,420 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="-200 -200 400 400">  <rect x="-200" y="-200" width="400" height="400" fill="white" />
+  <defs>
+    <image id="tex0" href="data:image/svg+xml;base64,PHN2ZyB0cmFuc2Zvcm09J3NjYWxlKDEsIC0xKScgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjQwMCI+PHN0eWxlPjwvc3R5bGU+PHJlY3QgY2xhc3M9ImJvdW5kYXJ5IiB4PSIwIiB5PSIwIiBmaWxsPSJ0cmFuc3BhcmVudCIgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0MDAiLz48L3N2Zz4=" width="1" height="1" preserveAspectRatio="none" style="image-rendering:pixelated"/>
+    <clipPath id="clip0" clipPathUnits="objectBoundingBox"><polygon points="0,0 0.1,0 0.1,0.1" /></clipPath>
+    <clipPath id="clip1" clipPathUnits="objectBoundingBox"><polygon points="0,0 0.1,0.1 0,0.1" /></clipPath>
+    <clipPath id="clip2" clipPathUnits="objectBoundingBox"><polygon points="0.1,0 0.2,0 0.2,0.1" /></clipPath>
+    <clipPath id="clip3" clipPathUnits="objectBoundingBox"><polygon points="0.1,0 0.2,0.1 0.1,0.1" /></clipPath>
+    <clipPath id="clip4" clipPathUnits="objectBoundingBox"><polygon points="0.2,0 0.3,0 0.3,0.1" /></clipPath>
+    <clipPath id="clip5" clipPathUnits="objectBoundingBox"><polygon points="0.2,0 0.3,0.1 0.2,0.1" /></clipPath>
+    <clipPath id="clip6" clipPathUnits="objectBoundingBox"><polygon points="0.3,0 0.4,0 0.4,0.1" /></clipPath>
+    <clipPath id="clip7" clipPathUnits="objectBoundingBox"><polygon points="0.3,0 0.4,0.1 0.3,0.1" /></clipPath>
+    <clipPath id="clip8" clipPathUnits="objectBoundingBox"><polygon points="0.4,0 0.5,0 0.5,0.1" /></clipPath>
+    <clipPath id="clip9" clipPathUnits="objectBoundingBox"><polygon points="0.4,0 0.5,0.1 0.4,0.1" /></clipPath>
+    <clipPath id="clip10" clipPathUnits="objectBoundingBox"><polygon points="0.5,0 0.6,0 0.6,0.1" /></clipPath>
+    <clipPath id="clip11" clipPathUnits="objectBoundingBox"><polygon points="0.5,0 0.6,0.1 0.5,0.1" /></clipPath>
+    <clipPath id="clip12" clipPathUnits="objectBoundingBox"><polygon points="0.6,0 0.7,0 0.7,0.1" /></clipPath>
+    <clipPath id="clip13" clipPathUnits="objectBoundingBox"><polygon points="0.6,0 0.7,0.1 0.6,0.1" /></clipPath>
+    <clipPath id="clip14" clipPathUnits="objectBoundingBox"><polygon points="0.7,0 0.8,0 0.8,0.1" /></clipPath>
+    <clipPath id="clip15" clipPathUnits="objectBoundingBox"><polygon points="0.7,0 0.8,0.1 0.7,0.1" /></clipPath>
+    <clipPath id="clip16" clipPathUnits="objectBoundingBox"><polygon points="0.8,0 0.9,0 0.9,0.1" /></clipPath>
+    <clipPath id="clip17" clipPathUnits="objectBoundingBox"><polygon points="0.8,0 0.9,0.1 0.8,0.1" /></clipPath>
+    <clipPath id="clip18" clipPathUnits="objectBoundingBox"><polygon points="0.9,0 1,0 1,0.1" /></clipPath>
+    <clipPath id="clip19" clipPathUnits="objectBoundingBox"><polygon points="0.9,0 1,0.1 0.9,0.1" /></clipPath>
+    <clipPath id="clip20" clipPathUnits="objectBoundingBox"><polygon points="0,0.1 0.1,0.1 0.1,0.2" /></clipPath>
+    <clipPath id="clip21" clipPathUnits="objectBoundingBox"><polygon points="0,0.1 0.1,0.2 0,0.2" /></clipPath>
+    <clipPath id="clip22" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.1 0.2,0.1 0.2,0.2" /></clipPath>
+    <clipPath id="clip23" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.1 0.2,0.2 0.1,0.2" /></clipPath>
+    <clipPath id="clip24" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.1 0.3,0.1 0.3,0.2" /></clipPath>
+    <clipPath id="clip25" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.1 0.3,0.2 0.2,0.2" /></clipPath>
+    <clipPath id="clip26" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.1 0.4,0.1 0.4,0.2" /></clipPath>
+    <clipPath id="clip27" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.1 0.4,0.2 0.3,0.2" /></clipPath>
+    <clipPath id="clip28" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.1 0.5,0.1 0.5,0.2" /></clipPath>
+    <clipPath id="clip29" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.1 0.5,0.2 0.4,0.2" /></clipPath>
+    <clipPath id="clip30" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.1 0.6,0.1 0.6,0.2" /></clipPath>
+    <clipPath id="clip31" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.1 0.6,0.2 0.5,0.2" /></clipPath>
+    <clipPath id="clip32" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.1 0.7,0.1 0.7,0.2" /></clipPath>
+    <clipPath id="clip33" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.1 0.7,0.2 0.6,0.2" /></clipPath>
+    <clipPath id="clip34" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.1 0.8,0.1 0.8,0.2" /></clipPath>
+    <clipPath id="clip35" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.1 0.8,0.2 0.7,0.2" /></clipPath>
+    <clipPath id="clip36" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.1 0.9,0.1 0.9,0.2" /></clipPath>
+    <clipPath id="clip37" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.1 0.9,0.2 0.8,0.2" /></clipPath>
+    <clipPath id="clip38" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.1 1,0.1 1,0.2" /></clipPath>
+    <clipPath id="clip39" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.1 1,0.2 0.9,0.2" /></clipPath>
+    <clipPath id="clip40" clipPathUnits="objectBoundingBox"><polygon points="0,0.2 0.1,0.2 0.1,0.3" /></clipPath>
+    <clipPath id="clip41" clipPathUnits="objectBoundingBox"><polygon points="0,0.2 0.1,0.3 0,0.3" /></clipPath>
+    <clipPath id="clip42" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.2 0.2,0.2 0.2,0.3" /></clipPath>
+    <clipPath id="clip43" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.2 0.2,0.3 0.1,0.3" /></clipPath>
+    <clipPath id="clip44" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.2 0.3,0.2 0.3,0.3" /></clipPath>
+    <clipPath id="clip45" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.2 0.3,0.3 0.2,0.3" /></clipPath>
+    <clipPath id="clip46" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.2 0.4,0.2 0.4,0.3" /></clipPath>
+    <clipPath id="clip47" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.2 0.4,0.3 0.3,0.3" /></clipPath>
+    <clipPath id="clip48" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.2 0.5,0.2 0.5,0.3" /></clipPath>
+    <clipPath id="clip49" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.2 0.5,0.3 0.4,0.3" /></clipPath>
+    <clipPath id="clip50" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.2 0.6,0.2 0.6,0.3" /></clipPath>
+    <clipPath id="clip51" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.2 0.6,0.3 0.5,0.3" /></clipPath>
+    <clipPath id="clip52" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.2 0.7,0.2 0.7,0.3" /></clipPath>
+    <clipPath id="clip53" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.2 0.7,0.3 0.6,0.3" /></clipPath>
+    <clipPath id="clip54" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.2 0.8,0.2 0.8,0.3" /></clipPath>
+    <clipPath id="clip55" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.2 0.8,0.3 0.7,0.3" /></clipPath>
+    <clipPath id="clip56" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.2 0.9,0.2 0.9,0.3" /></clipPath>
+    <clipPath id="clip57" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.2 0.9,0.3 0.8,0.3" /></clipPath>
+    <clipPath id="clip58" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.2 1,0.2 1,0.3" /></clipPath>
+    <clipPath id="clip59" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.2 1,0.3 0.9,0.3" /></clipPath>
+    <clipPath id="clip60" clipPathUnits="objectBoundingBox"><polygon points="0,0.3 0.1,0.3 0.1,0.4" /></clipPath>
+    <clipPath id="clip61" clipPathUnits="objectBoundingBox"><polygon points="0,0.3 0.1,0.4 0,0.4" /></clipPath>
+    <clipPath id="clip62" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.3 0.2,0.3 0.2,0.4" /></clipPath>
+    <clipPath id="clip63" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.3 0.2,0.4 0.1,0.4" /></clipPath>
+    <clipPath id="clip64" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.3 0.3,0.3 0.3,0.4" /></clipPath>
+    <clipPath id="clip65" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.3 0.3,0.4 0.2,0.4" /></clipPath>
+    <clipPath id="clip66" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.3 0.4,0.3 0.4,0.4" /></clipPath>
+    <clipPath id="clip67" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.3 0.4,0.4 0.3,0.4" /></clipPath>
+    <clipPath id="clip68" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.3 0.5,0.3 0.5,0.4" /></clipPath>
+    <clipPath id="clip69" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.3 0.5,0.4 0.4,0.4" /></clipPath>
+    <clipPath id="clip70" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.3 0.6,0.3 0.6,0.4" /></clipPath>
+    <clipPath id="clip71" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.3 0.6,0.4 0.5,0.4" /></clipPath>
+    <clipPath id="clip72" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.3 0.7,0.3 0.7,0.4" /></clipPath>
+    <clipPath id="clip73" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.3 0.7,0.4 0.6,0.4" /></clipPath>
+    <clipPath id="clip74" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.3 0.8,0.3 0.8,0.4" /></clipPath>
+    <clipPath id="clip75" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.3 0.8,0.4 0.7,0.4" /></clipPath>
+    <clipPath id="clip76" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.3 0.9,0.3 0.9,0.4" /></clipPath>
+    <clipPath id="clip77" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.3 0.9,0.4 0.8,0.4" /></clipPath>
+    <clipPath id="clip78" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.3 1,0.3 1,0.4" /></clipPath>
+    <clipPath id="clip79" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.3 1,0.4 0.9,0.4" /></clipPath>
+    <clipPath id="clip80" clipPathUnits="objectBoundingBox"><polygon points="0,0.4 0.1,0.4 0.1,0.5" /></clipPath>
+    <clipPath id="clip81" clipPathUnits="objectBoundingBox"><polygon points="0,0.4 0.1,0.5 0,0.5" /></clipPath>
+    <clipPath id="clip82" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.4 0.2,0.4 0.2,0.5" /></clipPath>
+    <clipPath id="clip83" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.4 0.2,0.5 0.1,0.5" /></clipPath>
+    <clipPath id="clip84" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.4 0.3,0.4 0.3,0.5" /></clipPath>
+    <clipPath id="clip85" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.4 0.3,0.5 0.2,0.5" /></clipPath>
+    <clipPath id="clip86" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.4 0.4,0.4 0.4,0.5" /></clipPath>
+    <clipPath id="clip87" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.4 0.4,0.5 0.3,0.5" /></clipPath>
+    <clipPath id="clip88" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.4 0.5,0.4 0.5,0.5" /></clipPath>
+    <clipPath id="clip89" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.4 0.5,0.5 0.4,0.5" /></clipPath>
+    <clipPath id="clip90" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.4 0.6,0.4 0.6,0.5" /></clipPath>
+    <clipPath id="clip91" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.4 0.6,0.5 0.5,0.5" /></clipPath>
+    <clipPath id="clip92" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.4 0.7,0.4 0.7,0.5" /></clipPath>
+    <clipPath id="clip93" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.4 0.7,0.5 0.6,0.5" /></clipPath>
+    <clipPath id="clip94" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.4 0.8,0.4 0.8,0.5" /></clipPath>
+    <clipPath id="clip95" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.4 0.8,0.5 0.7,0.5" /></clipPath>
+    <clipPath id="clip96" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.4 0.9,0.4 0.9,0.5" /></clipPath>
+    <clipPath id="clip97" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.4 0.9,0.5 0.8,0.5" /></clipPath>
+    <clipPath id="clip98" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.4 1,0.4 1,0.5" /></clipPath>
+    <clipPath id="clip99" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.4 1,0.5 0.9,0.5" /></clipPath>
+    <clipPath id="clip100" clipPathUnits="objectBoundingBox"><polygon points="0,0.5 0.1,0.5 0.1,0.6" /></clipPath>
+    <clipPath id="clip101" clipPathUnits="objectBoundingBox"><polygon points="0,0.5 0.1,0.6 0,0.6" /></clipPath>
+    <clipPath id="clip102" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.5 0.2,0.5 0.2,0.6" /></clipPath>
+    <clipPath id="clip103" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.5 0.2,0.6 0.1,0.6" /></clipPath>
+    <clipPath id="clip104" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.5 0.3,0.5 0.3,0.6" /></clipPath>
+    <clipPath id="clip105" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.5 0.3,0.6 0.2,0.6" /></clipPath>
+    <clipPath id="clip106" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.5 0.4,0.5 0.4,0.6" /></clipPath>
+    <clipPath id="clip107" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.5 0.4,0.6 0.3,0.6" /></clipPath>
+    <clipPath id="clip108" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.5 0.5,0.5 0.5,0.6" /></clipPath>
+    <clipPath id="clip109" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.5 0.5,0.6 0.4,0.6" /></clipPath>
+    <clipPath id="clip110" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.5 0.6,0.5 0.6,0.6" /></clipPath>
+    <clipPath id="clip111" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.5 0.6,0.6 0.5,0.6" /></clipPath>
+    <clipPath id="clip112" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.5 0.7,0.5 0.7,0.6" /></clipPath>
+    <clipPath id="clip113" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.5 0.7,0.6 0.6,0.6" /></clipPath>
+    <clipPath id="clip114" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.5 0.8,0.5 0.8,0.6" /></clipPath>
+    <clipPath id="clip115" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.5 0.8,0.6 0.7,0.6" /></clipPath>
+    <clipPath id="clip116" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.5 0.9,0.5 0.9,0.6" /></clipPath>
+    <clipPath id="clip117" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.5 0.9,0.6 0.8,0.6" /></clipPath>
+    <clipPath id="clip118" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.5 1,0.5 1,0.6" /></clipPath>
+    <clipPath id="clip119" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.5 1,0.6 0.9,0.6" /></clipPath>
+    <clipPath id="clip120" clipPathUnits="objectBoundingBox"><polygon points="0,0.6 0.1,0.6 0.1,0.7" /></clipPath>
+    <clipPath id="clip121" clipPathUnits="objectBoundingBox"><polygon points="0,0.6 0.1,0.7 0,0.7" /></clipPath>
+    <clipPath id="clip122" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.6 0.2,0.6 0.2,0.7" /></clipPath>
+    <clipPath id="clip123" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.6 0.2,0.7 0.1,0.7" /></clipPath>
+    <clipPath id="clip124" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.6 0.3,0.6 0.3,0.7" /></clipPath>
+    <clipPath id="clip125" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.6 0.3,0.7 0.2,0.7" /></clipPath>
+    <clipPath id="clip126" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.6 0.4,0.6 0.4,0.7" /></clipPath>
+    <clipPath id="clip127" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.6 0.4,0.7 0.3,0.7" /></clipPath>
+    <clipPath id="clip128" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.6 0.5,0.6 0.5,0.7" /></clipPath>
+    <clipPath id="clip129" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.6 0.5,0.7 0.4,0.7" /></clipPath>
+    <clipPath id="clip130" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.6 0.6,0.6 0.6,0.7" /></clipPath>
+    <clipPath id="clip131" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.6 0.6,0.7 0.5,0.7" /></clipPath>
+    <clipPath id="clip132" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.6 0.7,0.6 0.7,0.7" /></clipPath>
+    <clipPath id="clip133" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.6 0.7,0.7 0.6,0.7" /></clipPath>
+    <clipPath id="clip134" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.6 0.8,0.6 0.8,0.7" /></clipPath>
+    <clipPath id="clip135" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.6 0.8,0.7 0.7,0.7" /></clipPath>
+    <clipPath id="clip136" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.6 0.9,0.6 0.9,0.7" /></clipPath>
+    <clipPath id="clip137" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.6 0.9,0.7 0.8,0.7" /></clipPath>
+    <clipPath id="clip138" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.6 1,0.6 1,0.7" /></clipPath>
+    <clipPath id="clip139" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.6 1,0.7 0.9,0.7" /></clipPath>
+    <clipPath id="clip140" clipPathUnits="objectBoundingBox"><polygon points="0,0.7 0.1,0.7 0.1,0.8" /></clipPath>
+    <clipPath id="clip141" clipPathUnits="objectBoundingBox"><polygon points="0,0.7 0.1,0.8 0,0.8" /></clipPath>
+    <clipPath id="clip142" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.7 0.2,0.7 0.2,0.8" /></clipPath>
+    <clipPath id="clip143" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.7 0.2,0.8 0.1,0.8" /></clipPath>
+    <clipPath id="clip144" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.7 0.3,0.7 0.3,0.8" /></clipPath>
+    <clipPath id="clip145" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.7 0.3,0.8 0.2,0.8" /></clipPath>
+    <clipPath id="clip146" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.7 0.4,0.7 0.4,0.8" /></clipPath>
+    <clipPath id="clip147" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.7 0.4,0.8 0.3,0.8" /></clipPath>
+    <clipPath id="clip148" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.7 0.5,0.7 0.5,0.8" /></clipPath>
+    <clipPath id="clip149" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.7 0.5,0.8 0.4,0.8" /></clipPath>
+    <clipPath id="clip150" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.7 0.6,0.7 0.6,0.8" /></clipPath>
+    <clipPath id="clip151" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.7 0.6,0.8 0.5,0.8" /></clipPath>
+    <clipPath id="clip152" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.7 0.7,0.7 0.7,0.8" /></clipPath>
+    <clipPath id="clip153" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.7 0.7,0.8 0.6,0.8" /></clipPath>
+    <clipPath id="clip154" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.7 0.8,0.7 0.8,0.8" /></clipPath>
+    <clipPath id="clip155" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.7 0.8,0.8 0.7,0.8" /></clipPath>
+    <clipPath id="clip156" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.7 0.9,0.7 0.9,0.8" /></clipPath>
+    <clipPath id="clip157" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.7 0.9,0.8 0.8,0.8" /></clipPath>
+    <clipPath id="clip158" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.7 1,0.7 1,0.8" /></clipPath>
+    <clipPath id="clip159" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.7 1,0.8 0.9,0.8" /></clipPath>
+    <clipPath id="clip160" clipPathUnits="objectBoundingBox"><polygon points="0,0.8 0.1,0.8 0.1,0.9" /></clipPath>
+    <clipPath id="clip161" clipPathUnits="objectBoundingBox"><polygon points="0,0.8 0.1,0.9 0,0.9" /></clipPath>
+    <clipPath id="clip162" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.8 0.2,0.8 0.2,0.9" /></clipPath>
+    <clipPath id="clip163" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.8 0.2,0.9 0.1,0.9" /></clipPath>
+    <clipPath id="clip164" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.8 0.3,0.8 0.3,0.9" /></clipPath>
+    <clipPath id="clip165" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.8 0.3,0.9 0.2,0.9" /></clipPath>
+    <clipPath id="clip166" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.8 0.4,0.8 0.4,0.9" /></clipPath>
+    <clipPath id="clip167" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.8 0.4,0.9 0.3,0.9" /></clipPath>
+    <clipPath id="clip168" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.8 0.5,0.8 0.5,0.9" /></clipPath>
+    <clipPath id="clip169" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.8 0.5,0.9 0.4,0.9" /></clipPath>
+    <clipPath id="clip170" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.8 0.6,0.8 0.6,0.9" /></clipPath>
+    <clipPath id="clip171" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.8 0.6,0.9 0.5,0.9" /></clipPath>
+    <clipPath id="clip172" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.8 0.7,0.8 0.7,0.9" /></clipPath>
+    <clipPath id="clip173" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.8 0.7,0.9 0.6,0.9" /></clipPath>
+    <clipPath id="clip174" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.8 0.8,0.8 0.8,0.9" /></clipPath>
+    <clipPath id="clip175" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.8 0.8,0.9 0.7,0.9" /></clipPath>
+    <clipPath id="clip176" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.8 0.9,0.8 0.9,0.9" /></clipPath>
+    <clipPath id="clip177" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.8 0.9,0.9 0.8,0.9" /></clipPath>
+    <clipPath id="clip178" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.8 1,0.8 1,0.9" /></clipPath>
+    <clipPath id="clip179" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.8 1,0.9 0.9,0.9" /></clipPath>
+    <clipPath id="clip180" clipPathUnits="objectBoundingBox"><polygon points="0,0.9 0.1,0.9 0.1,1" /></clipPath>
+    <clipPath id="clip181" clipPathUnits="objectBoundingBox"><polygon points="0,0.9 0.1,1 0,1" /></clipPath>
+    <clipPath id="clip182" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.9 0.2,0.9 0.2,1" /></clipPath>
+    <clipPath id="clip183" clipPathUnits="objectBoundingBox"><polygon points="0.1,0.9 0.2,1 0.1,1" /></clipPath>
+    <clipPath id="clip184" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.9 0.3,0.9 0.3,1" /></clipPath>
+    <clipPath id="clip185" clipPathUnits="objectBoundingBox"><polygon points="0.2,0.9 0.3,1 0.2,1" /></clipPath>
+    <clipPath id="clip186" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.9 0.4,0.9 0.4,1" /></clipPath>
+    <clipPath id="clip187" clipPathUnits="objectBoundingBox"><polygon points="0.3,0.9 0.4,1 0.3,1" /></clipPath>
+    <clipPath id="clip188" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.9 0.5,0.9 0.5,1" /></clipPath>
+    <clipPath id="clip189" clipPathUnits="objectBoundingBox"><polygon points="0.4,0.9 0.5,1 0.4,1" /></clipPath>
+    <clipPath id="clip190" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.9 0.6,0.9 0.6,1" /></clipPath>
+    <clipPath id="clip191" clipPathUnits="objectBoundingBox"><polygon points="0.5,0.9 0.6,1 0.5,1" /></clipPath>
+    <clipPath id="clip192" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.9 0.7,0.9 0.7,1" /></clipPath>
+    <clipPath id="clip193" clipPathUnits="objectBoundingBox"><polygon points="0.6,0.9 0.7,1 0.6,1" /></clipPath>
+    <clipPath id="clip194" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.9 0.8,0.9 0.8,1" /></clipPath>
+    <clipPath id="clip195" clipPathUnits="objectBoundingBox"><polygon points="0.7,0.9 0.8,1 0.7,1" /></clipPath>
+    <clipPath id="clip196" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.9 0.9,0.9 0.9,1" /></clipPath>
+    <clipPath id="clip197" clipPathUnits="objectBoundingBox"><polygon points="0.8,0.9 0.9,1 0.8,1" /></clipPath>
+    <clipPath id="clip198" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.9 1,0.9 1,1" /></clipPath>
+    <clipPath id="clip199" clipPathUnits="objectBoundingBox"><polygon points="0.9,0.9 1,1 0.9,1" /></clipPath>
+  </defs>
+  <g stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <polygon fill="rgba(0,140,0,0.8)" points="86,21 87,12 -23,-44 -23,-36" />
+    <polygon fill="rgba(0,140,0,0.8)" points="32,61 -77,-11 -23,-36 86,21" />
+    <polygon fill="rgba(0,140,0,0.8)" points="-77,-11 -78,-19 -23,-44 -23,-36" />
+    <polygon fill="rgba(0,140,0,0.8)" points="32,61 33,52 87,12 86,21" />
+    <polygon fill="rgba(0,140,0,0.8)" points="33,52 -78,-19 -23,-44 87,12" />
+    <g transform="matrix(-137.05517929876285 -87.71028304902194 60.88433454312653 -42.153130857324356 32.967560468145045 51.77201735739997)" clip-path="url(#clip0)"><use href="#tex0"/></g>
+    <g transform="matrix(-136.85217119501107 -85.42586678390018 60.68132643937474 -44.43754712244612 32.967560468145045 51.77201735739997)" clip-path="url(#clip1)"><use href="#tex0"/></g>
+    <g transform="matrix(-130.05363757213402 -83.22955339134529 60.98881081659291 -40.04044718637863 32.26740629548216 51.3239443916323)" clip-path="url(#clip2)"><use href="#tex0"/></g>
+    <g transform="matrix(-129.94916129866763 -81.11686972039956 60.88433454312653 -42.153130857324356 32.256958668135525 51.112676024537734)" clip-path="url(#clip3)"><use href="#tex0"/></g>
+    <g transform="matrix(-123.57524964824199 -79.08362296089234 61.00846183768832 -38.08270404574333 30.971728710703758 50.49475830554172)" clip-path="url(#clip4)"><use href="#tex0"/></g>
+    <g transform="matrix(-123.5555986271466 -77.12587982025701 60.98881081659293 -40.04044718637863 30.96779850648468 50.10320967741465)" clip-path="url(#clip5)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.56916218052626 -75.23994748284136 60.95506734195179 -36.26511274232999 29.169902470389044 49.34165566212641)" clip-path="url(#clip6)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.62255667626275 -73.42235617942805 61.008461837688266 -38.0827040457433 29.185920819109988 48.79637827110241)" clip-path="url(#clip7)"><use href="#tex0"/></g>
+    <g transform="matrix(-111.99055424788017 -71.66984321319316 60.83877683273707 -34.574607833797174 26.938459297330567 47.913613954267156)" clip-path="url(#clip8)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.10684475709493 -69.97933830466033 60.95506734195182 -36.26511274233002 26.984975501016514 47.237411990854014)" clip-path="url(#clip9)"><use href="#tex0"/></g>
+    <g transform="matrix(-106.7997985469355 -68.34795013262803 60.66835581190611 -32.999611661973304 24.343081446858292 46.25266741398458)" clip-path="url(#clip10)"><use href="#tex0"/></g>
+    <g transform="matrix(-106.97021956776643 -66.77295396080416 60.83877683273707 -34.574607833797174 24.428291957273757 45.46516932807264)" clip-path="url(#clip11)"><use href="#tex0"/></g>
+    <g transform="matrix(-101.96175557765179 -65.25178025119524 60.45139101855608 -31.52983558610385 21.440255665288078 44.394965485124914)" clip-path="url(#clip12)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.17872037100187 -63.78200417532581 60.66835581190611 -32.999611661973304 21.570434541298084 43.51309983960324)" clip-path="url(#clip13)"><use href="#tex0"/></g>
+    <g transform="matrix(-97.44517725748989 -62.36133594327945 60.19446216007145 -30.156111521312056 18.278650841174738 42.371654469583845)" clip-path="url(#clip14)"><use href="#tex0"/></g>
+    <g transform="matrix(-97.70210611597435 -60.987611878487705 60.45139101855597 -31.529835586103793 18.458501042113824 41.41004762422963)" clip-path="url(#clip15)"><use href="#tex0"/></g>
+    <g transform="matrix(-93.22220099497679 -59.658786173256544 59.903286133006645 -28.870248614389453 14.90026983116411 40.209614653565524)" clip-path="url(#clip16)"><use href="#tex0"/></g>
+    <g transform="matrix(-93.5133770220416 -58.3729232663339 60.194462160071566 -30.156111521312113 15.13321065281616 39.180924328027416)" clip-path="url(#clip17)"><use href="#tex0"/></g>
+    <g transform="matrix(-89.26791887429943 -57.128190789449405 59.582838563314 -27.664910859738598 11.34141592255446 37.93207880813907)" clip-path="url(#clip18)"><use href="#tex0"/></g>
+    <g transform="matrix(-89.58836644399219 -55.92285303479855 59.903286133006645 -28.870248614389453 11.62981873527815 36.847274828953346)" clip-path="url(#clip19)"><use href="#tex0"/></g>
+    <g transform="matrix(-136.85217119501107 -85.42586678390018 59.3291791269545 -41.07642253402071 33.10277519938707 51.43590489855744)" clip-path="url(#clip20)"><use href="#tex0"/></g>
+    <g transform="matrix(-136.6137201735025 -83.22955339134523 59.09072810544592 -43.27273592657565 33.126620301537926 51.655536237812925)" clip-path="url(#clip21)"><use href="#tex0"/></g>
+    <g transform="matrix(-129.94916129866763 -81.11686972039956 59.46978688591784 -39.043175774513486 32.3984134338564 50.801680516256646)" clip-path="url(#clip22)"><use href="#tex0"/></g>
+    <g transform="matrix(-129.8085535397043 -79.08362296089234 59.3291791269545 -41.07642253402071 32.3984134338564 50.801680516256646)" clip-path="url(#clip23)"><use href="#tex0"/></g>
+    <g transform="matrix(-123.5555986271466 -77.12587982025701 59.525874672738134 -37.15724343709809 31.114092120870165 49.814889302486606)" clip-path="url(#clip24)"><use href="#tex0"/></g>
+    <g transform="matrix(-123.49951084032631 -75.23994748284164 59.469786885917856 -39.043175774513486 31.108483342188137 49.626296068745056)" clip-path="url(#clip25)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.62255667626275 -73.42235617942805 59.50892102304397 -35.40473047086297 29.335874900574417 48.5285809136144)" clip-path="url(#clip26)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.63951032595685 -71.66984321319293 59.52587467273808 -37.15724343709806 29.33926563051324 48.178078320367376)" clip-path="url(#clip27)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.10684475709493 -69.97933830466033 59.42883994205914 -33.77334229883069 27.137598241005783 46.988234946504086)" clip-path="url(#clip28)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.18692583807982 -68.347950132628 59.508921023044024 -35.404730470863015 27.16162256530123 46.49881849489438)" clip-path="url(#clip29)"><use href="#tex0"/></g>
+    <g transform="matrix(-106.97021956776643 -66.77295396080416 59.29421411741197 -32.252168589221796 24.58274822880624 45.2329254036151)" clip-path="url(#clip30)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.10484539241364 -65.25178025119526 59.42883994205914 -33.77334229883069 24.636598558665156 44.624455919771535)" clip-path="url(#clip31)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.17872037100187 -63.78200417532581 59.11248977783458 -30.831500357175628 21.726021144705236 43.29628870912348)" clip-path="url(#clip32)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.3604447105792 -62.36133594327964 59.29421411741197 -32.252168589221796 21.816883314493907 42.585954593100396)" clip-path="url(#clip33)"><use href="#tex0"/></g>
+    <g transform="matrix(-97.70210611597435 -60.987611878487705 58.89014011976644 -29.50267465194436 18.614626131992814 41.20733153081369)" clip-path="url(#clip34)"><use href="#tex0"/></g>
+    <g transform="matrix(-97.92445577404243 -59.658786173256516 59.112489777834526 -30.831500357175564 18.74803592683361 40.41003610767497)" clip-path="url(#clip35)"><use href="#tex0"/></g>
+    <g transform="matrix(-93.5133770220416 -58.3729232663339 58.63280286401357 -28.25794217505978 15.289376582421994 38.99110739340219)" clip-path="url(#clip36)"><use href="#tex0"/></g>
+    <g transform="matrix(-93.77071427779458 -57.12819078944926 58.8901401197665 -29.50267465194443 15.469512661448846 38.11979465958292)" clip-path="url(#clip37)"><use href="#tex0"/></g>
+    <g transform="matrix(-89.58836644399219 -55.92285303479855 58.345396433234555 -27.090354040221598 11.785607705255202 36.66928537153651)" clip-path="url(#clip38)"><use href="#tex0"/></g>
+    <g transform="matrix(-89.8757728747712 -54.755264899960366 58.63280286401357 -28.25794217505978 12.015532849878582 35.73521486366596)" clip-path="url(#clip39)"><use href="#tex0"/></g>
+    <g transform="matrix(-136.6137201735025 -83.22955339134523 57.83285682867063 -40.04044718637863 33.378194556892964 51.009078489773486)" clip-path="url(#clip40)"><use href="#tex0"/></g>
+    <g transform="matrix(-136.34272397018856 -81.1168697203995 57.5618606253567 -42.153130857324356 33.43239379755576 51.43161522396264)" clip-path="url(#clip41)"><use href="#tex0"/></g>
+    <g transform="matrix(-129.8085535397043 -79.08362296089234 58.00681549881034 -38.0827040457433 32.662886159485204 50.202936818601124)" clip-path="url(#clip42)"><use href="#tex0"/></g>
+    <g transform="matrix(-129.63459486956458 -77.12587982025701 57.83285682867063 -40.04044718637863 32.68028202649917 50.398711132664666)" clip-path="url(#clip43)"><use href="#tex0"/></g>
+    <g transform="matrix(-123.49951084032628 -75.23994748284159 58.09668200352474 -36.26511274233002 31.38310431866677 49.070683462308395)" clip-path="url(#clip44)"><use href="#tex0"/></g>
+    <g transform="matrix(-123.4096443356119 -73.42235617942828 58.00681549881037 -38.08270404574333 31.38310431866677 49.070683462308395)" clip-path="url(#clip45)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.6395103259569 -71.66984321319298 58.113635653218836 -34.574607833797145 29.621713434417103 47.66155119970716)" clip-path="url(#clip46)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.62255667626279 -69.97933830466012 58.09668200352473 -36.26511274232999 29.620018069447692 47.49250070885388)" clip-path="url(#clip47)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.18692583807977 -68.34795013262797 58.067354490923805 -32.999611661973304 27.44993587172524 46.01779473311644)" clip-path="url(#clip48)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.23320700037482 -66.77295396080413 58.11363565321885 -34.574607833797145 27.459192104184254 45.70279549875167)" clip-path="url(#clip49)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.10484539241358 -65.25178025119524 57.96623619764901 -31.529835586103864 24.92911930754711 44.17575457722618)" clip-path="url(#clip50)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.20596368568837 -63.782004175325795 58.067354490923805 -32.999611661973304 24.959454795529545 43.73482175446535)" clip-path="url(#clip51)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.3604447105792 -62.36133594327961 57.8175831014309 -30.1561115213121 22.11220951769009 42.16674317951845)" clip-path="url(#clip52)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.50909780679731 -60.98761187848785 57.96623619764901 -31.529835586103864 22.171670756177377 41.61725355360175)" clip-path="url(#clip53)"><use href="#tex0"/></g>
+    <g transform="matrix(-97.92445577404254 -59.65878617325659 57.62775769490554 -28.87024861438948 19.044982343419747 40.01778575911786)" clip-path="url(#clip54)"><use href="#tex0"/></g>
+    <g transform="matrix(-98.1142811805679 -58.372923266333984 57.8175831014309 -30.156111521312084 19.139895046682426 39.37485430565658)" clip-path="url(#clip55)"><use href="#tex0"/></g>
+    <g transform="matrix(-93.77071427779453 -57.128190789449235 57.40231382174693 -27.664910859738654 15.767077921052561 37.75224190114167)" clip-path="url(#clip56)"><use href="#tex0"/></g>
+    <g transform="matrix(-93.99615815095314 -55.92285303479841 57.62775769490554 -28.87024861438948 15.902344244947813 37.029039248351154)" clip-path="url(#clip57)"><use href="#tex0"/></g>
+    <g transform="matrix(-89.8757728747712 -54.75526489996034 57.14610770901584 -26.53351223055634 12.312871880878163 35.390328874765295)" clip-path="url(#clip58)"><use href="#tex0"/></g>
+    <g transform="matrix(-90.1319789875023 -53.623866270778024 57.40231382174693 -27.664910859738654 12.492216159789962 34.59834983433771)" clip-path="url(#clip59)"><use href="#tex0"/></g>
+    <g transform="matrix(-136.3427239701885 -81.11686972039945 56.3924369823776 -39.04317577451371 33.78322089044954 50.49862869911949)" clip-path="url(#clip60)"><use href="#tex0"/></g>
+    <g transform="matrix(-136.04185743116653 -79.08362296089228 56.09157044335558 -41.076422534020935 33.87348085215612 51.10860272697164)" clip-path="url(#clip61)"><use href="#tex0"/></g>
+    <g transform="matrix(-129.63459486956458 -77.12587982025704 56.59717235181648 -37.15724343709826 33.05098736955547 49.5337500078806)" clip-path="url(#clip62)"><use href="#tex0"/></g>
+    <g transform="matrix(-129.4298595001257 -75.23994748284153 56.3924369823776 -39.04317577451371 33.091934443443236 49.91093647536369)" clip-path="url(#clip63)"><use href="#tex0"/></g>
+    <g transform="matrix(-123.40964433561187 -73.42235617942828 56.71835028339392 -35.404730470863115 31.769643883291643 48.26729138984426)" clip-path="url(#clip64)"><use href="#tex0"/></g>
+    <g transform="matrix(-123.28846640403444 -71.66984321319312 56.59717235181648 -37.15724343709826 31.78176167644937 48.44254268646777)" clip-path="url(#clip65)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.6225566762628 -69.97933830466013 56.76685383043303 -33.773342298830805 30.018966521375237 46.74496957580419)" clip-path="url(#clip66)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.5740531292237 -68.34795013262783 56.71835028339393 -35.404730470863115 30.018966521375237 46.74496957580419)" clip-path="url(#clip67)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.2332070003748 -66.77295396080413 56.75212562363243 -32.25216858922191 27.867645113060213 45.006063725379086)" clip-path="url(#clip68)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.24793520717537 -65.25178025119523 56.766853830433014 -33.7733422988308 27.869117933740267 44.85394635441819)" clip-path="url(#clip69)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.20596368568833 -63.78200417532579 56.682377145652595 -30.83150035717572 25.37494799911093 43.084388363026065)" clip-path="url(#clip70)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.27571216366817 -62.3613359432796 56.75212562363243 -32.25216858922191 25.388897694706902 42.80025471661682)" clip-path="url(#clip71)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.50909780679731 -60.98761187848784 56.564764399341584 -29.50267465194453 22.592112295669594 41.00910527335394)" clip-path="url(#clip72)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.6267105531083 -59.65878617325666 56.682377145652595 -30.83150035717572 22.627396119562917 40.610457561784585)" clip-path="url(#clip73)"><use href="#tex0"/></g>
+    <g transform="matrix(-98.11428118056796 -58.37292326633401 56.40553589861929 -28.257942175059867 19.56350920752547 38.805403501780745)" clip-path="url(#clip74)"><use href="#tex0"/></g>
+    <g transform="matrix(-98.27350968129025 -57.12819078944935 56.564764399341584 -29.50267465194456 19.627200607814387 38.30751051102688)" clip-path="url(#clip75)"><use href="#tex0"/></g>
+    <g transform="matrix(-93.99615815095308 -55.92285303479835 56.21015777145112 -27.090354040221627 16.327624221984593 36.49507087610097)" clip-path="url(#clip76)"><use href="#tex0"/></g>
+    <g transform="matrix(-94.19153627812125 -54.75526489996014 56.405535898619235 -28.25794217505984 16.42531328556862 35.91127680868186)" clip-path="url(#clip77)"><use href="#tex0"/></g>
+    <g transform="matrix(-90.1319789875023 -53.623866270778024 55.98341986142691 -25.993664575814535 12.917884347885717 34.09697594916041)" clip-path="url(#clip78)"><use href="#tex0"/></g>
+    <g transform="matrix(-90.35871689752662 -52.52717680637093 56.21015777145118 -27.090354040221683 13.053927093900313 33.43896227051613)" clip-path="url(#clip79)"><use href="#tex0"/></g>
+    <g transform="matrix(-136.0418574311666 -79.08362296089234 55.005169159932734 -38.0827040457433 34.30804136552521 49.91111533166058)" clip-path="url(#clip80)"><use href="#tex0"/></g>
+    <g transform="matrix(-135.7135911119825 -77.12587982025696 54.67690284074865 -40.040447186378685 34.43934789319883 50.694212587914706)" clip-path="url(#clip81)"><use href="#tex0"/></g>
+    <g transform="matrix(-129.4298595001257 -75.23994748284156 55.23829666509795 -36.26511274232999 33.553590570355055 48.79971126249018)" clip-path="url(#clip82)"><use href="#tex0"/></g>
+    <g transform="matrix(-129.1967319949605 -73.42235617942825 55.005169159932734 -38.0827040457433 33.623528821904614 49.344988653514164)" clip-path="url(#clip83)"><use href="#tex0"/></g>
+    <g transform="matrix(-123.28846640403447 -71.66984321319315 55.388494473700945 -34.574607833797174 32.265232827695684 47.4094884451474)" clip-path="url(#clip84)"><use href="#tex0"/></g>
+    <g transform="matrix(-123.13826859543147 -69.9793383046603 55.23829666509795 -36.26511274233002 32.29527238941628 47.74758942685398)" clip-path="url(#clip85)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.5740531292237 -68.3479501326278 55.466353169941755 -32.9996116619733 30.51976536675604 45.78292205224821)" clip-path="url(#clip86)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.49619443298289 -66.77295396080393 55.388494473700945 -34.57460783379716 30.527551236380116 45.9404216694306)" clip-path="url(#clip87)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.2479352071754 -65.25178025119524 55.48108137674234 -31.529835586103864 28.38342691521653 43.95654366932742)" clip-path="url(#clip88)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.23320700037482 -63.782004175325795 55.46635316994176 -32.999611661973304 28.38342691521653 43.95654366932742)" clip-path="url(#clip89)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.2757121636682 -62.36133594327961 55.44070404279037 -30.1561115213121 25.913466327043714 41.961831889452895)" clip-path="url(#clip90)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.31608949762017 -60.98761187848785 55.48108137674234 -31.529835586103864 25.917504060438915 41.82445948297372)" clip-path="url(#clip91)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.62671055310832 -59.65878617325667 55.35222925680458 -28.87024861438948 23.159455275102104 39.82595686467009)" clip-path="url(#clip92)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.71518533909412 -58.372923266334055 55.44070404279037 -30.1561115213121 23.177150232299265 39.56878428328558)" clip-path="url(#clip93)"><use href="#tex0"/></g>
+    <g transform="matrix(-98.2735096812902 -57.12819078944929 55.221789080179974 -27.664910859738626 20.164390735479415 37.57240499414468)" clip-path="url(#clip94)"><use href="#tex0"/></g>
+    <g transform="matrix(-98.40394985791482 -55.922853034798436 55.352229256804605 -28.87024861438948 20.20352278846682 37.21080366774943)" clip-path="url(#clip95)"><use href="#tex0"/></g>
+    <g transform="matrix(-94.1915362781213 -54.755264899960196 55.05475884500805 -26.533512230556283 16.965624107012815 35.22150483088032)" clip-path="url(#clip96)"><use href="#tex0"/></g>
+    <g transform="matrix(-94.35856651329323 -53.62386627077788 55.221789080179974 -27.664910859738598 17.03243620108161 34.768945379207395)" clip-path="url(#clip97)"><use href="#tex0"/></g>
+    <g transform="matrix(-90.35871689752656 -52.527176806370875 54.855858534912386 -25.47012651789288 13.595646788515836 32.790871261584556)" clip-path="url(#clip98)"><use href="#tex0"/></g>
+    <g transform="matrix(-90.55761720762223 -51.46379109370747 55.05475884500805 -26.533512230556283 13.695096943563698 32.25917840525284)" clip-path="url(#clip99)"><use href="#tex0"/></g>
+    <g transform="matrix(-135.7135911119825 -77.12587982025696 53.66847003089458 -37.15724343709829 34.94356429812592 49.252610713274535)" clip-path="url(#clip100)"><use href="#tex0"/></g>
+    <g transform="matrix(-135.36020815992504 -75.2399474828415 53.31508707883711 -39.04317577451371 35.12025577415466 50.19557688198225)" clip-path="url(#clip101)"><use href="#tex0"/></g>
+    <g transform="matrix(-129.1967319949605 -73.42235617942825 53.927779543743554 -35.40473047086313 34.16222362999923 48.006001866074094)" clip-path="url(#clip102)"><use href="#tex0"/></g>
+    <g transform="matrix(-128.93742248211157 -71.6698432131931 53.66847003089458 -37.15724343709829 34.2659474351388 48.70700705256813)" clip-path="url(#clip103)"><use href="#tex0"/></g>
+    <g transform="matrix(-123.13826859543147 -69.9793383046603 54.10486771880667 -33.77334229883083 32.861986862561935 46.501704205104375)" clip-path="url(#clip104)"><use href="#tex0"/></g>
+    <g transform="matrix(-122.96118042036835 -68.347950132628 53.927779543743554 -35.40473047086313 32.91511331508086 46.99112065671406)" clip-path="url(#clip105)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.49619443298289 -66.77295396080393 54.21003712985275 -32.25216858922193 31.11677990830421 44.77920204714298)" clip-path="url(#clip106)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.39102502193683 -65.25178025119504 54.1048677188067 -33.773342298830826 31.137813790513448 45.08343678906476)" clip-path="url(#clip107)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.23320700037482 -63.782004175325795 54.25226451347036 -30.83150035717575 28.99047124345223 42.87248801692864)" clip-path="url(#clip108)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.19097961675723 -62.36133594327961 54.210037129852765 -32.25216858922194 28.994693981814006 43.01455484013326)" clip-path="url(#clip109)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.31608949762017 -60.98761187848785 54.2393886789165 -29.502674651944574 26.538350409351835 40.81087901589407)" clip-path="url(#clip110)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.32896533217402 -59.65878617325667 54.25226451347036 -30.83150035717575 26.538350409351835 40.81087901589407)" clip-path="url(#clip111)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.71518533909412 -58.372923266334055 54.17826893322467 -28.257942175059895 23.80836778708212 38.61969961015947)" clip-path="url(#clip112)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.77630508478595 -57.12819078944938 54.2393886789165 -29.502674651944574 23.814479761651295 38.49522636247099)" clip-path="url(#clip113)"><use href="#tex0"/></g>
+    <g transform="matrix(-98.40394985791482 -55.922853034798436 54.07491910966772 -27.090354040221655 20.84217786203523 36.320856380665504)" clip-path="url(#clip114)"><use href="#tex0"/></g>
+    <g transform="matrix(-98.50729968147175 -54.755264899960224 54.17826893322464 -28.257942175059867 20.862847826746634 36.08733875369788)" clip-path="url(#clip115)"><use href="#tex0"/></g>
+    <g transform="matrix(-94.35856651329323 -53.62386627077788 53.93462133035905 -25.993664575814535 17.676020075991914 33.93332223724525)" clip-path="url(#clip116)"><use href="#tex0"/></g>
+    <g transform="matrix(-94.49886429260192 -52.52717680637073 54.074919109667746 -27.090354040221683 17.718109409784503 33.6043153979231)" clip-path="url(#clip117)"><use href="#tex0"/></g>
+    <g transform="matrix(-90.55761720762223 -51.46379109370747 53.76202287120566 -24.962247624215877 14.341464930465179 31.47354610208285)" clip-path="url(#clip118)"><use href="#tex0"/></g>
+    <g transform="matrix(-90.73021566677562 -50.43237414210881 53.93462133035905 -25.993664575814535 14.410504314126484 31.060979321443355)" clip-path="url(#clip119)"><use href="#tex0"/></g>
+    <g transform="matrix(-135.36020815992504 -75.2399474828415 52.37991132667116 -36.26511274232999 35.68136122545417 48.52873906267202)" clip-path="url(#clip120)"><use href="#tex0"/></g>
+    <g transform="matrix(-134.98381965430917 -73.42235617942825 52.0035228210553 -38.08270404574324 35.90719432882372 49.61929384471995)" clip-path="url(#clip121)"><use href="#tex0"/></g>
+    <g transform="matrix(-128.93742248211157 -71.6698432131931 52.663353294183025 -34.57460783379716 34.869017477165755 47.15742569058747)" clip-path="url(#clip122)"><use href="#tex0"/></g>
+    <g transform="matrix(-128.65398051459965 -69.97933830466027 52.37991132667116 -36.26511274232999 35.01073846092163 48.00267814485389)" clip-path="url(#clip123)"><use href="#tex0"/></g>
+    <g transform="matrix(-122.96118042036835 -68.347950132628 52.86535184895973 -32.999611661973304 33.5525699319511 45.54804937138016)" clip-path="url(#clip124)"><use href="#tex0"/></g>
+    <g transform="matrix(-122.75918186559164 -66.77295396080413 52.663353294183025 -34.574607833797174 33.63336935386184 46.17804784010972)" clip-path="url(#clip125)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.39102502193683 -65.25178025119504 52.99592655583558 -31.529835586103857 31.803178488296084 43.737332761428576)" clip-path="url(#clip126)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.26045031506092 -63.78200417532561 52.865351848959676 -32.9996116619733 31.842350900358838 44.17826558418941)" clip-path="url(#clip127)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.19097961675723 -62.36133594327961 53.06382498414981 -30.1561115213121 29.68242126923576 41.75692059938736)" clip-path="url(#clip128)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.12308118844302 -60.98761187848785 52.99592655583561 -31.529835586103864 29.696000954898594 42.03166541234571)" clip-path="url(#clip129)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.32896533217402 -59.65878617325667 53.07670081870367 -28.87024861438948 27.243688626211846 39.63412797022233)" clip-path="url(#clip130)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.31608949762017 -58.372923266334055 53.06382498414981 -30.1561115213121 27.244976209667236 39.76271426091458)" clip-path="url(#clip131)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.77630508478595 -57.12819078944938 53.0412643386132 -27.664910859738598 24.533354365833304 37.39256808714751)" clip-path="url(#clip132)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.81174156487641 -55.92285303479849 53.07670081870367 -28.87024861438948 24.533354365833304 37.39256808714751)" clip-path="url(#clip133)"><use href="#tex0"/></g>
+    <g transform="matrix(-98.50729968147175 -54.755264899960224 52.9634099810001 -26.533512230556283 21.59176319808121 35.05268078699558)" clip-path="url(#clip134)"><use href="#tex0"/></g>
+    <g transform="matrix(-98.58515403908484 -53.62386627077788 53.04126433861319 -27.664910859738626 21.59954863384253 34.93954092407738)" clip-path="url(#clip135)"><use href="#tex0"/></g>
+    <g transform="matrix(-94.49886429260192 -52.52717680637073 52.84832482823674 -25.470126517892822 18.454065978643257 32.63217888452593)" clip-path="url(#clip136)"><use href="#tex0"/></g>
+    <g transform="matrix(-94.61394944536531 -51.46379109370724 52.963409981000126 -26.533512230556312 18.477083009195923 32.41950174199324)" clip-path="url(#clip137)"><use href="#tex0"/></g>
+    <g transform="matrix(-90.73021566677562 -50.43237414210881 52.70058115607782 -24.469409566482284 15.150928418695003 30.146426315843854)" clip-path="url(#clip138)"><use href="#tex0"/></g>
+    <g transform="matrix(-90.87795933893455 -49.431657190698274 52.84832482823674 -25.470126517892822 15.195251520342666 29.846211230420636)" clip-path="url(#clip139)"><use href="#tex0"/></g>
+    <g transform="matrix(-134.98381965430917 -73.42235617942825 51.13720880409289 -35.4047304708631 36.5136141406976 47.7447123423039)" clip-path="url(#clip140)"><use href="#tex0"/></g>
+    <g transform="matrix(-134.58637856018845 -71.6698432131931 50.73976770997217 -37.15724343709826 36.79182290658207 48.9714714186685)" clip-path="url(#clip141)"><use href="#tex0"/></g>
+    <g transform="matrix(-128.65398051459965 -69.97933830466027 51.44288160717986 -33.77334229883079 35.66665926456574 46.25843883440448)" clip-path="url(#clip142)"><use href="#tex0"/></g>
+    <g transform="matrix(-128.3483077115127 -68.34795013262799 51.13720880409289 -35.4047304708631 35.850062946417836 47.23727173762386)" clip-path="url(#clip143)"><use href="#tex0"/></g>
+    <g transform="matrix(-122.75918186559164 -66.77295396080412 51.66794863607265 -32.25216858922188 34.330152614538804 44.55234036890697)" clip-path="url(#clip144)"><use href="#tex0"/></g>
+    <g transform="matrix(-122.53411483669879 -65.2517802511952 51.44288160717986 -33.773342298830784 34.4426861289852 45.31292722371142)" clip-path="url(#clip145)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.26045031506095 -63.78200417532564 51.82215188128771 -30.83150035717572 32.57259087772954 42.66058767083112)" clip-path="url(#clip146)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.10624706984589 -62.36133594327946 51.66794863607271 -32.2521685892219 32.63427217581554 43.22885496364959)" clip-path="url(#clip147)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.12308118844298 -60.98761187848782 51.91401295849103 -29.50267465194453 30.453340473039688 40.61265275843424)" clip-path="url(#clip148)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.03122011123966 -59.658786173256644 51.82215188128771 -30.8315003571757 30.48089879620072 41.01130047000359)" clip-path="url(#clip149)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.31608949762013 -58.37292326633404 51.95100196782971 -28.25794217505984 28.02395232109121 38.43399571853807)" clip-path="url(#clip150)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.27910048828144 -57.12819078944935 51.91401295849103 -29.50267465194453 28.031350122958948 38.682942213915)" clip-path="url(#clip151)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.81174156487637 -55.92285303479849 51.93968044788388 -27.090354040221627 25.329268625407067 36.14664188522988)" clip-path="url(#clip152)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.8230630848222 -54.75526489996028 51.95100196782971 -28.25794217505984 25.32813647341248 36.263400698713696)" clip-path="url(#clip153)"><use href="#tex0"/></g>
+    <g transform="matrix(-98.58515403908496 -53.62386627077794 51.88582279929105 -25.99366457581459 22.4083577113679 33.76966852533022)" clip-path="url(#clip154)"><use href="#tex0"/></g>
+    <g transform="matrix(-98.63901168767785 -52.527176806370875 51.939680447883944 -27.090354040221655 22.4083577113679 33.76966852533022)" clip-path="url(#clip155)"><use href="#tex0"/></g>
+    <g transform="matrix(-94.61394944536525 -51.46379109370724 51.79451974691591 -24.962247624215934 19.295306173055224 31.319616517555374)" clip-path="url(#clip156)"><use href="#tex0"/></g>
+    <g transform="matrix(-94.7052524977403 -50.43237414210864 51.88582279929099 -25.993664575814535 19.304436478292708 31.216474822395504)" clip-path="url(#clip157)"><use href="#tex0"/></g>
+    <g transform="matrix(-90.87795933893455 -49.431657190698274 51.67026676397461 -23.991024237714214 16.019892165326183 28.81083963429569)" clip-path="url(#clip158)"><use href="#tex0"/></g>
+    <g transform="matrix(-91.00221232187582 -48.4604338041965 51.79451974691591 -24.962247624215934 16.044742761914428 28.616594956995314)" clip-path="url(#clip159)"><use href="#tex0"/></g>
+    <g transform="matrix(-134.58637856018845 -71.6698432131931 49.938212114665475 -34.57460783379716 37.43306738282729 46.905362936027615)" clip-path="url(#clip160)"><use href="#tex0"/></g>
+    <g transform="matrix(-134.16969243376752 -69.97933830466025 49.52152598824466 -36.26511274233002 37.76641628396385 48.257766862853885)" clip-path="url(#clip161)"><use href="#tex0"/></g>
+    <g transform="matrix(-128.3483077115127 -68.34795013262799 50.26435052797808 -32.9996116619733 36.548349567309515 45.313176690511995)" clip-path="url(#clip162)"><use href="#tex0"/></g>
+    <g transform="matrix(-128.02216929820008 -66.77295396080412 49.938212114665475 -34.57460783379716 36.776646456628384 46.41567401078869)" clip-path="url(#clip163)"><use href="#tex0"/></g>
+    <g transform="matrix(-122.53411483669885 -65.25178025119523 50.51077173492905 -31.52983558610385 35.18837402678628 43.518121853529905)" clip-path="url(#clip164)"><use href="#tex0"/></g>
+    <g transform="matrix(-122.28769362974788 -63.78200417532578 50.26435052797808 -32.999611661973304 35.33622675095688 44.399987499051576)" clip-path="url(#clip165)"><use href="#tex0"/></g>
+    <g transform="matrix(-117.10624706984589 -62.36133594327943 50.68694592550952 -30.1561115213121 33.41907434426565 41.55200930932178)" clip-path="url(#clip166)"><use href="#tex0"/></g>
+    <g transform="matrix(-116.93007287926542 -60.987611878487684 50.51077173492905 -31.529835586103843 33.50716143955589 42.23887134171767)" clip-path="url(#clip167)"><use href="#tex0"/></g>
+    <g transform="matrix(-112.03122011123972 -59.65878617325667 50.80117238060302 -28.87024861438948 31.297682396748627 39.44229907577454)" clip-path="url(#clip168)"><use href="#tex0"/></g>
+    <g transform="matrix(-111.91699365614622 -58.372923266334055 50.68694592550952 -30.1561115213121 31.343372978785993 39.95664423854358)" clip-path="url(#clip169)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.27910048828149 -57.12819078944938 50.86073959704663 -27.664910859738598 28.873968812114697 37.212731180150115)" clip-path="url(#clip170)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.21953327183788 -55.92285303479849 50.80117238060302 -28.87024861438948 28.89183897704777 37.574332506545375)" clip-path="url(#clip171)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.82306308482222 -54.75526489996028 50.87206111699245 -26.533512230556312 26.191289154082448 34.883856743110925)" clip-path="url(#clip172)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.81174156487641 -53.623866270777995 50.86073959704663 -27.664910859738598 26.193553458071612 35.1101364689474)" clip-path="url(#clip173)"><use href="#tex0"/></g>
+    <g transform="matrix(-98.63901168767774 -52.52717680637079 50.84079112156134 -25.470126517892822 23.28746917242617 32.47348650746778)" clip-path="url(#clip174)"><use href="#tex0"/></g>
+    <g transform="matrix(-98.67028168310883 -51.46379109370736 50.87206111699243 -26.533512230556283 23.284342172883065 32.579825078734174)" clip-path="url(#clip175)"><use href="#tex0"/></g>
+    <g transform="matrix(-94.70525249774033 -50.43237414210864 50.77192310828019 -24.469409566482284 20.19555623110105 29.99707081492926)" clip-path="url(#clip176)"><use href="#tex0"/></g>
+    <g transform="matrix(-94.77412051102151 -49.431657190698104 50.84079112156137 -25.470126517892822 20.19555623110105 29.99707081492926)" clip-path="url(#clip177)"><use href="#tex0"/></g>
+    <g transform="matrix(-91.00221232187585 -48.460433804196555 50.66987437745064 -23.526531996906613 16.944459057486625 27.468022455147832)" clip-path="url(#clip178)"><use href="#tex0"/></g>
+    <g transform="matrix(-91.1042610527054 -47.51755623462088 50.77192310828019 -24.469409566482284 16.9546639305696 27.373734698190283)" clip-path="url(#clip179)"><use href="#tex0"/></g>
+    <g transform="matrix(-134.16969243376752 -69.97933830466025 48.78089549555341 -33.773342298830826 38.43298372738593 46.015173463704606)" clip-path="url(#clip180)"><use href="#tex0"/></g>
+    <g transform="matrix(-133.7354350026567 -68.34795013262794 48.34663806444246 -35.40473047086313 38.823815415385866 47.4834228185337)" clip-path="url(#clip181)"><use href="#tex0"/></g>
+    <g transform="matrix(-128.02216929820008 -66.77295396080412 49.125860142292936 -32.252168589221924 37.50776323176376 44.325478690670984)" clip-path="url(#clip182)"><use href="#tex0"/></g>
+    <g transform="matrix(-127.67720465146056 -65.2517802511952 48.78089549555341 -33.773342298830826 37.783734949155246 45.542417658358104)" clip-path="url(#clip183)"><use href="#tex0"/></g>
+    <g transform="matrix(-122.28769362974788 -63.78200417532578 49.39203924910555 -30.831500357175756 36.12130690194181 42.44868732473378)" clip-path="url(#clip184)"><use href="#tex0"/></g>
+    <g transform="matrix(-122.02151452293526 -62.361335943279606 49.125860142292936 -32.25216858922193 36.307632276710706 43.44315508716609)" clip-path="url(#clip185)"><use href="#tex0"/></g>
+    <g transform="matrix(-116.93007287926542 -60.987611878487684 49.58863723806593 -29.50267465194456 34.33708248673281 40.41442650097427)" clip-path="url(#clip186)"><use href="#tex0"/></g>
+    <g transform="matrix(-116.73347489030499 -59.65878617325649 49.39203924910555 -30.83150035717575 34.45504128010913 41.21172192411297)" clip-path="url(#clip187)"><use href="#tex0"/></g>
+    <g transform="matrix(-111.91699365614622 -58.372923266334055 49.72373500243512 -28.257942175059895 32.210262809552944 38.248291826916585)" clip-path="url(#clip188)"><use href="#tex0"/></g>
+    <g transform="matrix(-111.78189589177703 -57.12819078944938 49.58863723806593 -29.502674651944574 32.277811691737554 38.870658065358924)" clip-path="url(#clip189)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.21953327183788 -55.92285303479849 49.80444178610044 -27.090354040221683 29.788896512099853 35.97242738979449)" clip-path="url(#clip190)"><use href="#tex0"/></g>
+    <g transform="matrix(-107.13882648817255 -54.75526489996028 49.72373500243512 -28.257942175059895 29.821179225565956 36.43946264372981)" clip-path="url(#clip191)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.81174156487641 -53.623866270777995 49.837024268223274 -25.99366457581459 27.114897254012504 33.6060148134157)" clip-path="url(#clip192)"><use href="#tex0"/></g>
+    <g transform="matrix(-102.77915908275358 -52.5271768063709 49.80444178610044 -27.090354040221683 27.12467199864936 33.93502165273782)" clip-path="url(#clip193)"><use href="#tex0"/></g>
+    <g transform="matrix(-98.67028168310883 -51.46379109370736 49.82701662262668 -24.962247624215934 24.224882217812137 31.165686933027473)" clip-path="url(#clip194)"><use href="#tex0"/></g>
+    <g transform="matrix(-98.68028932870541 -50.432374142108756 49.83702426822326 -25.99366457581459 24.222880688692825 31.371970323347277)" clip-path="url(#clip195)"><use href="#tex0"/></g>
+    <g transform="matrix(-94.77412051102151 -49.431657190698104 49.779314640864925 -23.991024237714157 21.15088506372784 28.6658787627685)" clip-path="url(#clip196)"><use href="#tex0"/></g>
+    <g transform="matrix(-94.82182249278327 -48.46043380419627 49.82701662262669 -24.96224762421599 21.146114865551674 28.763001101418652)" clip-path="url(#clip197)"><use href="#tex0"/></g>
+    <g transform="matrix(-91.1042610527054 -47.51755623462088 49.698256460337376 -23.075400031481706 17.92096391371814 26.119126116689756)" clip-path="url(#clip198)"><use href="#tex0"/></g>
+    <g transform="matrix(-91.18531923323295 -46.60193202838843 49.779314640864925 -23.991024237714157 17.92096391371814 26.119126116689756)" clip-path="url(#clip199)"><use href="#tex0"/></g>
+    <polygon fill="rgba(128,128,128,0.5)" points="-10,-19 -11,-32 -26,-40 -25,-27" />
+    <polygon fill="rgba(128,128,128,0.5)" points="-27,-11 -42,-19 -25,-27 -10,-19" />
+    <polygon fill="rgba(128,128,128,0.5)" points="-42,-19 -42,-32 -26,-40 -25,-27" />
+    <polygon fill="rgba(128,128,128,0.5)" points="-27,-11 -27,-23 -11,-32 -10,-19" />
+    <polygon fill="rgba(128,128,128,0.5)" points="-27,-23 -42,-32 -26,-40 -11,-32" />
+    <polygon fill="rgba(128,128,128,0.5)" points="-27,-11 -42,-19 -42,-32 -27,-23" />
+    <polygon fill="rgba(0,140,0,0.8)" points="32,61 -77,-11 -78,-19 33,52" />
+  </g>
+  <g font-family="sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" transform="matrix(-0.8677949342122545 -0.48675767761990396 0.8901489588565189 -0.44634869553660633 -26.55238313642018 -31.73689394206018)"><text x="0" y="0" fill="white">U1</text></g>
+</svg>
