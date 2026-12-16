@@ -32,6 +32,5 @@ test("a board without thickness still gets a finite board box", async () => {
     (box: any) => box.projectionSubdivision !== undefined,
   ) as any
 
-  expect(board).toBeDefined()
   expect(board.size.y).toBe(1.4)
 })
