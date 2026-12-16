@@ -77,7 +77,9 @@ export async function convertCircuitJsonToSimple3dScene(
       ? { x: cad.position.x, y: cad.position.z, z: cad.position.y }
       : {
           x: pcbComp?.center.x ?? 0,
-          y: boardThickness / 2 + size.y / 2,
+          y:
+            (pcbComp?.layer === "bottom" ? -1 : 1) *
+            (boardThickness / 2 + size.y / 2),
           z: pcbComp?.center.y ?? 0,
         }
 
@@ -183,7 +185,9 @@ export async function convertCircuitJsonToSimple3dScene(
     boxes.push({
       center: {
         x: comp.center.x,
-        y: boardThickness / 2 + compHeight / 2,
+        y:
+          (comp.layer === "bottom" ? -1 : 1) *
+          (boardThickness / 2 + compHeight / 2),
         z: comp.center.y,
       },
       size: {
