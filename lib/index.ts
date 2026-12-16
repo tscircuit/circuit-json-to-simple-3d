@@ -161,7 +161,7 @@ export async function convertCircuitJsonToSimple3dScene(
       },
       size: {
         x: pcbBoard.width,
-        y: pcbBoard.thickness,
+        y: pcbBoard.thickness ?? DEFAULT_BOARD_THICKNESS,
         z: pcbBoard.height,
       },
       faceImages: {
