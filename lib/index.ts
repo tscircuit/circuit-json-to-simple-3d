@@ -1,5 +1,4 @@
-import type { CircuitJson } from "circuit-json"
-import type { CadComponent } from "circuit-json"
+import type { CircuitJson, CadComponent, PcbBoard } from "circuit-json"
 import { cju } from "@tscircuit/circuit-json-util"
 import { renderScene, type Box, type Camera } from "@tscircuit/simple-3d-svg"
 import {
@@ -24,6 +23,60 @@ const convertRotationFromCadRotation = (rot: {
     x: (rot.x * Math.PI) / 180 - Math.PI / 2,
     y: (rot.y * Math.PI) / 180,
     z: (rot.z * Math.PI) / 180,
+  }
+}
+
+const resolveBoardBounds = (
+  pcbBoard: PcbBoard,
+): { width: number; height: number; center: { x: number; y: number } } => {
+  const outline = pcbBoard.outline
+  let outlineWidth: number | undefined
+  let outlineHeight: number | undefined
+  let outlineCenter: { x: number; y: number } | undefined
+
+  if (Array.isArray(outline) && outline.length > 0) {
+    let minX = Number.POSITIVE_INFINITY
+    let maxX = Number.NEGATIVE_INFINITY
+    let minY = Number.POSITIVE_INFINITY
+    let maxY = Number.NEGATIVE_INFINITY
+    for (const pt of outline) {
+      if (Number.isFinite(pt.x) && Number.isFinite(pt.y)) {
+        if (pt.x < minX) minX = pt.x
+        if (pt.x > maxX) maxX = pt.x
+        if (pt.y < minY) minY = pt.y
+        if (pt.y > maxY) maxY = pt.y
+      }
+    }
+    if (
+      Number.isFinite(minX) &&
+      Number.isFinite(maxX) &&
+      Number.isFinite(minY) &&
+      Number.isFinite(maxY)
+    ) {
+      outlineWidth = maxX - minX
+      outlineHeight = maxY - minY
+      outlineCenter = {
+        x: (minX + maxX) / 2,
+        y: (minY + maxY) / 2,
+      }
+    }
+  }
+
+  return {
+    width:
+      typeof pcbBoard.width === "number" && Number.isFinite(pcbBoard.width)
+        ? pcbBoard.width
+        : (outlineWidth ?? 0),
+    height:
+      typeof pcbBoard.height === "number" && Number.isFinite(pcbBoard.height)
+        ? pcbBoard.height
+        : (outlineHeight ?? 0),
+    center:
+      pcbBoard.center &&
+      Number.isFinite(pcbBoard.center.x) &&
+      Number.isFinite(pcbBoard.center.y)
+        ? pcbBoard.center
+        : (outlineCenter ?? { x: 0, y: 0 }),
   }
 }
 
@@ -64,11 +117,11 @@ export async function convertCircuitJsonToSimple3dScene(
     // the pcb_component footprint, finally to a small default cube
     const pcbComp = db.pcb_component.get(cad.pcb_component_id)
     const DEFAULT_SIZE = 2
-    const size =
-      cad.size ??
-      (pcbComp
+    const size = cad.size
+      ? { x: cad.size.x, y: cad.size.z, z: cad.size.y }
+      : pcbComp
         ? { x: pcbComp.width, y: DEFAULT_COMP_HEIGHT, z: pcbComp.height }
-        : { x: DEFAULT_SIZE, y: DEFAULT_SIZE, z: DEFAULT_SIZE })
+        : { x: DEFAULT_SIZE, y: DEFAULT_SIZE, z: DEFAULT_SIZE }
 
     // Position – use the explicit 3-D position when provided, otherwise put the
     // model on top of the PCB at the pcb_component centre
@@ -114,12 +167,19 @@ export async function convertCircuitJsonToSimple3dScene(
     } satisfies Box)
   }
 
+  const resolvedBoard = pcbBoard
+    ? {
+        ...pcbBoard,
+        ...resolveBoardBounds(pcbBoard),
+      }
+    : undefined
+
   let camera: Camera | undefined = opts.camera
 
   if (!camera) {
-    if (pcbBoard) {
+    if (resolvedBoard) {
       camera = getDefaultCameraForPcbBoard(
-        pcbBoard,
+        resolvedBoard,
         opts.anglePreset ?? "angle1",
         opts.defaultZoomMultiplier,
       )
@@ -138,7 +198,7 @@ export async function convertCircuitJsonToSimple3dScene(
     camera.focalLength = 1
   }
 
-  if (pcbBoard) {
+  if (resolvedBoard) {
     const pcbTopSvg = convertCircuitJsonToPcbSvg(circuitJson, {
       layer: "top",
       matchBoardAspectRatio: true,
@@ -155,14 +215,14 @@ export async function convertCircuitJsonToSimple3dScene(
 
     boxes.push({
       center: {
-        x: pcbBoard.center.x,
+        x: resolvedBoard.center.x,
         y: 0,
-        z: pcbBoard.center.y,
+        z: resolvedBoard.center.y,
       },
       size: {
-        x: pcbBoard.width,
-        y: pcbBoard.thickness,
-        z: pcbBoard.height,
+        x: resolvedBoard.width,
+        y: resolvedBoard.thickness,
+        z: resolvedBoard.height,
       },
       faceImages: {
         top: `data:image/svg+xml;base64,${btoa(pcbTopSvg)}`,
